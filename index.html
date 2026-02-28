@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odd Shoes - KicksAssistant Chatbot Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Demo page content -->
+    <div class="demo-content">
+        <h1>Odd Shoes Website Demo</h1>
+        <p>This is a demo page. The KicksAssistant chatbot widget appears in the bottom-right corner.</p>
+        <p>Click the chat icon to start a conversation.</p>
+    </div>
+
+    <!-- Chat Widget -->
+    <div id="kicks-chat-widget" class="chat-widget">
+        <!-- Chat Toggle Button (Floating) -->
+        <button id="chat-toggle" class="chat-toggle" aria-label="Toggle chat" aria-expanded="false">
+            <img src="img/logo.png" alt="Chat" class="chat-icon" />
+            <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+
+        <!-- Chat Container -->
+        <div id="chat-container" class="chat-container" role="dialog" aria-labelledby="chat-header-title" aria-hidden="true">
+            <!-- Chat Header -->
+            <div class="chat-header">
+                <div class="header-content">
+                    <div class="avatar">
+                        <span class="avatar-text">KA</span>
+                    </div>
+                    <div class="header-text">
+                        <h2 id="chat-header-title" class="header-title">KicksAssistant</h2>
+                        <p class="header-status">Your personal handy helper</p>
+                    </div>
+                </div>
+                <button id="minimize-chat" class="minimize-btn" aria-label="Minimize chat">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19 14L12 21L5 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Chat Messages -->
+            <div id="chat-messages" class="chat-messages" role="log" aria-live="polite" aria-atomic="false">
+                <!-- Messages will be dynamically inserted here -->
+            </div>
+
+            <!-- Quick Reply Buttons (shown dynamically) -->
+            <div id="quick-replies" class="quick-replies" role="group" aria-label="Quick reply options">
+                <!-- Quick reply buttons will be dynamically inserted here -->
+            </div>
+
+            <!-- Chat Input -->
+            <div class="chat-input-container">
+                <div id="contact-form" class="contact-form" style="display: none;">
+                    <!-- Contact form will be dynamically inserted here -->
+                </div>
+                <div id="text-input-wrapper" class="text-input-wrapper">
+                    <input 
+                        type="text" 
+                        id="chat-input" 
+                        class="chat-input" 
+                        placeholder="Type your message..."
+                        aria-label="Type your message"
+                        autocomplete="off"
+                    />
+                    <button id="send-btn" class="send-btn" aria-label="Send message">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Privacy Notice -->
+            <div class="privacy-notice">
+                <small>We respect your privacy. Contact info is stored locally and used only for follow-up.</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
